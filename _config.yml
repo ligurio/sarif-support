@@ -1,0 +1,2 @@
+exclude: [README.md, .gitignore, vendor]
+markdown: kramdown
