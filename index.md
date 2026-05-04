@@ -68,7 +68,7 @@ filers, metrics calculators, _etc._.
 | [cppcheck](https://sourceforge.net/projects/cppcheck/) | Static analysis of C/C++ code | [2024-10-27 / 2.16.0](https://sourceforge.net/p/cppcheck/news/2024/10/cppcheck-2160/) |
 | [CASR](https://github.com/ispras/casr) | Collect crash (or UndefinedBehaviorSanitizer error) reports, triage, and estimate severity | [2023-08-23 / 2.8.0](https://github.com/ispras/casr/releases/tag/v2.8.0) |
 | [CMake](https://github.com/Kitware/CMake) | CMake is a cross-platform, open-source build system generator | [4.0](https://cmake.org/cmake/help/v4.0/variable/CMAKE_EXPORT_SARIF.html) |
-| [CodeQL]() | Static analyzer | [Documentation](https://docs.github.com/en/code-security/codeql-cli/using-the-advanced-functionality-of-the-codeql-cli/sarif-output) |
+| [CodeQL](https://codeql.github.com/) | Static analyzer | [Documentation](https://docs.github.com/en/code-security/codeql-cli/using-the-advanced-functionality-of-the-codeql-cli/sarif-output) |
 | [emmylua-analyzer-rust](https://github.com/EmmyLuaLs/emmylua-analyzer-rust) | EmmyLua Analyzer Rust | [0.14.0](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/releases/tag/0.14.0)
 | [FlawFinder](https://github.com/david-a-wheeler/flawfinder) | Static analysis tool for finding vulnerabilities in C/C++ source code | |
 | [Frama-C](https://frama-c.com/) | An open-source extensible and collaborative platform dedicated to source-code analysis of C software | [25.0](https://frama-c.com/html/changelog.html) |
