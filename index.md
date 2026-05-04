@@ -20,8 +20,6 @@ Supporting SARIF is specifically useful for:
 
 **What is SARIF?**
 
-The terminal is capable of color and should be able to print color when
-instructed.
 SARIF, the Static Analysis Results Interchange Format,
 is a standard, JSON-based format for the output of static
 analysis tools. It has been [approved](https://www.oasis-open.org/news/announcements/static-analysis-results-interchange-format-sarif-v2-1-0-is-approved-as-an-oasis-s) as an [OASIS](https://www.oasis-open.org/) standard.
